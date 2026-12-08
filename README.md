@@ -9,7 +9,6 @@ By Pritidipa Das. Physics and astronomy.
 * **Demo video (30 seconds):** https://pritidipadas.github.io/nakshatra-chronus/media/chronos_demo.mp4
 * **Slides:** https://pritidipadas.github.io/nakshatra-chronus/deck.html
 * **The story of one star, in English and Bangla:** https://pritidipadas.github.io/nakshatra-chronus/story.html
-* **Real-data runs:** [GitHub Actions](https://github.com/PRITIDIPADAS/nakshatra-chronus/actions)
 
 ![The difference microscope](docs/figures/microscope.png)
 
