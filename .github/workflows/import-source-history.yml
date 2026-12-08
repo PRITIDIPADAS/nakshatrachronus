@@ -1,0 +1,25 @@
+name: Import original Nakshatra Chronus history
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/import-source-history.yml
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mirror all source branches and tags
+        env:
+          SOURCE_URL: https://github.com/PRITIDIPADAS/nakshatra-chronus.git
+          TARGET_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          git clone --mirror "$SOURCE_URL" source.git
+          git --git-dir=source.git push --force "$TARGET_URL" \
+            '+refs/heads/*:refs/heads/*' \
+            '+refs/tags/*:refs/tags/*'
